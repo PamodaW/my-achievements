@@ -10,6 +10,7 @@ A curated record of my completed courses and learning achievements in programmin
 - **Programming foundations:** Java, C#, Python, and coding fundamentals
 - **Data:** SQL and relational database fundamentals
 - **Developer tools:** Git and cloud computing foundations
+- **Cloud platforms:** Microsoft Azure architecture and services
 - **Emerging tools:** Large language models, generative AI, and agentic workflows
 
 ## Selected credentials
@@ -37,6 +38,7 @@ A curated record of my completed courses and learning achievements in programmin
 - [SQL Intermediate - Sololearn](<./SQL%20Intermediate%20-%20Sololearn.png>)
 - [Introduction to Git - DataCamp](<./Introduction%20to%20GIT%20-%20DataCamp.pdf>)
 - [Understanding Cloud Computing - DataCamp](<./Understanding%20Cloud%20Computing%20-%20DataCamp.pdf>)
+- [Understanding Microsoft Azure Architecture and Services](<./Understanding%20Microsoft%20Azure%20Architecture%20and%20Services.pdf>)
 
 ### AI and developer workflows
 
