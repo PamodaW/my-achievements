@@ -38,6 +38,11 @@ A curated record of my completed courses and learning achievements in programmin
 - [SQL Intermediate - Sololearn](<./SQL%20Intermediate%20-%20Sololearn.png>)
 - [Introduction to Git - DataCamp](<./Introduction%20to%20GIT%20-%20DataCamp.pdf>)
 - [Understanding Cloud Computing - DataCamp](<./Understanding%20Cloud%20Computing%20-%20DataCamp.pdf>)
+
+### Microsoft Azure
+
+- [Microsoft Azure Fundamentals (AZ-900)](<./Microsoft%20Azure%20Fundamentals%20%28AZ-900%29.pdf>)
+- [Understanding Microsoft Azure](<./Understanding%20Microsoft%20Azure.pdf>)
 - [Understanding Microsoft Azure Architecture and Services](<./Understanding%20Microsoft%20Azure%20Architecture%20and%20Services.pdf>)
 
 ### AI and developer workflows
